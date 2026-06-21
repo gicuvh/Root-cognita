@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Organizatie | Portal Oficial</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#acasa" aria-label="Pagina principala">
+        <span class="brand-mark">O</span>
+        <span class="brand-text">Cognita.md</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigare principala">
+        <a href="#despre">Despre</a>
+        <a href="#directii">Platforme</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="acasa">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Portal de informare si redirectionare</p>
+          <h1 id="hero-title">Cognita</h1>
+          <p class="hero-copy">
+            Un punct central unde vizitatorii pot afla rapid cine suntem, ce
+            facem si pot ajunge catre cele doua platforme principale ale
+            organizatiei.
+          </p>
+          <a class="hero-action" href="#directii">Alege platforma</a>
+        </div>
+      </section>
+
+      <section class="about-section" id="despre" aria-labelledby="about-title">
+        <div class="section-inner">
+          <div>
+            <p class="section-label">Despre organizatie</p>
+            <h2 id="about-title">Misiune, claritate si acces rapid la informatie</h2>
+          </div>
+          <p>
+            Aceasta pagina poate prezenta pe scurt organizatia: domeniul de
+            activitate, valorile, publicul deservit si rolul celor doua
+            website-uri adiacente. Textul poate fi adaptat pentru o institutie,
+            asociatie, fundatie, companie sau proiect comunitar.
+          </p>
+        </div>
+      </section>
+
+      <section class="cards-section" id="directii" aria-labelledby="cards-title">
+        <div class="section-heading">
+          <p class="section-label">Platforme adiacente</p>
+          <h2 id="cards-title">Unde vrei sa mergi?</h2>
+        </div>
+
+        <div class="redirect-grid">
+          <article class="redirect-card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3>Platforma principala</h3>
+            <p>
+              Acceseaza website-ul dedicat serviciilor, programelor sau
+              activitatilor principale ale organizatiei.
+            </p>
+            <button
+              class="redirect-button"
+              type="button"
+              data-url="https://exemplu-platforma-1.ro"
+            >
+              Deschide platforma
+            </button>
+          </article>
+
+          <article class="redirect-card accent">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3>Platforma secundara</h3>
+            <p>
+              Mergi catre pagina conexa pentru resurse, inscrieri, noutati sau
+              servicii complementare.
+            </p>
+            <button
+              class="redirect-button"
+              type="button"
+              data-url="https://exemplu-platforma-2.ro"
+            >
+              Deschide pagina
+            </button>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <p>&copy; <span id="currentYear"></span> Numele Organizatiei. Toate drepturile rezervate.</p>
+      <a href="mailto:contact@organizatie.ro">contact@organizatie.ro</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
